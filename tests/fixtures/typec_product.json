@@ -1,0 +1,33 @@
+{
+  "status": true,
+  "data": {
+    "product": {
+      "id": 1504580,
+      "heading": "کابل تایپ سی فست شارژ 100 وات باسئوس Pudding P10355703 طول 1.2 متر کد 2",
+      "in_stock": true,
+      "slug": "کابل-تایپ-سی-فست-شارژ-baseus-pudding-series-p10355703-6a-100w-1-2m-کد-2",
+      "minimum": 1,
+      "brand_heading": "باسئوس - Baseus",
+      "price": 813800,
+      "old_price": 0
+    },
+    "breadcrumb2": [
+      {
+        "heading": "موبایل و تبلت"
+      },
+      {
+        "heading": "کابل شارژ"
+      },
+      {
+        "heading": "کابل تایپ سی"
+      }
+    ],
+    "attributes": {
+      "مشخصات": {
+        "نوع رابط": "تایپ سی (Type-C)",
+        "توان خروجی": "100 وات",
+        "نوع محصول": "کابل USB to Type-C"
+      }
+    }
+  }
+}

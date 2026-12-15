@@ -1,0 +1,33 @@
+{
+  "status": true,
+  "data": {
+    "current_page": 1,
+    "total": 10668,
+    "last_page": 445,
+    "per_page": 24,
+    "product": [
+      {
+        "id": 1576878,
+        "heading": "کابل فیبر نوری نگزنس SC/UPC-LC/UPC SM-DX طول 3 متر",
+        "slug": "کابل-فیبر-نوری-نگزنس-sc-upc-lc-upc-sm-dx-طول-3-متر",
+        "in_stock": true,
+        "price": 703400,
+        "old_price": 0,
+        "percent": 0,
+        "minimum": 1,
+        "image_path": "https://static.technosun.ir/p/2026/12/14/1797237075_cjpu3xxds.jpg"
+      },
+      {
+        "id": 1557204,
+        "heading": "کابل شارژ چندکاره فست شارژ 66 وات اکسیژن LX-35 طول 1.2 متر",
+        "slug": "کابل-شارژ-چندکاره-فست-شارژ-66-وات-اکسیژن-lx-35-طول-1-2-متر",
+        "in_stock": true,
+        "price": 807000,
+        "old_price": 1345000,
+        "percent": 40,
+        "minimum": 1,
+        "image_path": "https://static.technosun.ir/p/2026/05/23/1779531773_qxjhcpj7g.jpg"
+      }
+    ]
+  }
+}

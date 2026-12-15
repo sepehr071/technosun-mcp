@@ -1,0 +1,84 @@
+{
+  "status": true,
+  "data": {
+    "attributes": {
+      "مشخصات": {
+        "روکش کابل": "پلاستیک",
+        "مقاوم در برابر پارگی و خمیدگی": "دارد",
+        "طول کابل": "3 متر"
+      }
+    },
+    "breadcrumb2": [
+      {
+        "slug": "computer-and-accessories",
+        "heading": "کامپیوتر"
+      },
+      {
+        "slug": "تجهیزات-شبکه",
+        "heading": "تجهیزات شبکه"
+      },
+      {
+        "slug": "شبکه-تلفن",
+        "heading": "کابل و تبدیل شبکه و تلفن"
+      },
+      {
+        "slug": "fiber-optic-cable",
+        "heading": "کابل فیبر نوری"
+      }
+    ],
+    "highlight": {
+      "روکش کابل": "پلاستیک",
+      "طول کابل": "3 متر"
+    },
+    "product": {
+      "id": 1576878,
+      "heading": "کابل فیبر نوری نگزنس SC/UPC-LC/UPC SM-DX طول 3 متر",
+      "label": "Nexans SC/UPC-LC/UPC SM-DX 3m Patch Cord Optical Fiber",
+      "slug": "کابل-فیبر-نوری-نگزنس-sc-upc-lc-upc-sm-dx-طول-3-متر",
+      "in_stock": true,
+      "price": 703400,
+      "old_price": 0,
+      "percent": 0,
+      "minimum": 1,
+      "product_image": "https://static.technosun.ir/p/2026/12/14/1797237075_cjpu3xxds.jpg",
+      "guarantee_name": "تضمین سلامت فیزیکی کالا",
+      "brand_heading": "دیگر برندها - Other Brands",
+      "price_rial": 7034000
+    },
+    "varieties": [
+      {
+        "id": 1740359,
+        "color": null,
+        "price": 703400,
+        "old_price": 0,
+        "max_quantity": 18,
+        "seller_company_name": "تکنوسان",
+        "guarantee_name": "تضمین سلامت فیزیکی کالا"
+      }
+    ],
+    "related": [
+      {
+        "id": 1576876,
+        "heading": "کابل فیبر نوری نگزنس SC/UPC-LC/UPC SM-DX طول 2 متر",
+        "slug": "کابل-فیبر-نوری-نگزنس-sc-upc-lc-upc-sm-dx-طول-2-متر",
+        "in_stock": true,
+        "price": 647700,
+        "old_price": 0,
+        "percent": 0,
+        "minimum": 1,
+        "image_path": "https://static.technosun.ir/p/2026/12/14/1797236579_rvev9hjwz.jpg"
+      },
+      {
+        "id": 1576875,
+        "heading": "کابل فیبر نوری نگزنس LC/UPC-LC/UPC SM-DX طول 10 متر",
+        "slug": "کابل-فیبر-نوری-نگزنس-lc-upc-lc-upc-sm-dx-طول-10-متر",
+        "in_stock": true,
+        "price": 1113200,
+        "old_price": 0,
+        "percent": 0,
+        "minimum": 1,
+        "image_path": "https://static.technosun.ir/p/2026/12/14/1797235875_5rkoa7ur5.jpg"
+      }
+    ]
+  }
+}

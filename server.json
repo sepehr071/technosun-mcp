@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sepehr071/technosun-mcp",
+  "title": "TechnoSun",
+  "description": "Unofficial read-only TechnoSun catalog with retail prices, specifications and comparisons.",
+  "repository": {
+    "url": "https://github.com/sepehr071/technosun-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/sepehr071/technosun-mcp",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "technosun-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "TECHNOSUN_MCP_PROXY",
+          "description": "Optional HTTP proxy URL for api.technosun.ir. System proxy settings are ignored.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

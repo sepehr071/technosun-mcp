@@ -1,0 +1,72 @@
+{
+  "status": true,
+  "data": {
+    "filters": {
+      "filters": {
+        "نوع محصول": {
+          "items": [
+            {
+              "id": 80521,
+              "content": "کابل USB to Type-C",
+              "heading": "کابل USB to Type-C",
+              "count": 1303,
+              "active": false
+            },
+            {
+              "id": 80520,
+              "content": "کابل USB to Lightning",
+              "heading": "کابل USB to Lightning",
+              "count": 1008,
+              "active": false
+            }
+          ]
+        }
+      },
+      "price_range": {
+        "active": false,
+        "minPrice": {
+          "value": 26000,
+          "active": false
+        },
+        "maxPrice": {
+          "value": 60000000,
+          "active": false
+        }
+      },
+      "brands": {
+        "items": [
+          {
+            "id": 168,
+            "heading": "دیگر برندها - Other Brands",
+            "count": 2561,
+            "active": false
+          },
+          {
+            "id": 3710,
+            "heading": "باسئوس - Baseus",
+            "count": 460,
+            "active": false
+          }
+        ]
+      },
+      "categories": {
+        "items": [
+          {
+            "rn": "1",
+            "id": "7049",
+            "heading": "کابل تایپ سی",
+            "count": 2154,
+            "active": false
+          },
+          {
+            "rn": "2",
+            "id": "7048",
+            "heading": "کابل آیفون",
+            "count": 1421,
+            "active": false
+          }
+        ]
+      }
+    }
+  }
+}

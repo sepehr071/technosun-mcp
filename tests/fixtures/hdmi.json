@@ -1,0 +1,91 @@
+{
+  "status": true,
+  "data": {
+    "attributes": {
+      "مشخصات": {
+        "کیفیت تصویر قابل پشتیبانی": "4k",
+        "نوع رابط": "HDMI",
+        "طول کابل": "3 متر",
+        "مقاوم در برابر کشش و خمیدگی": "دارد",
+        "جنس کابل": "پلاستیک",
+        "مقاوم در برابر پارگی": "دارد",
+        "نوع محصول": "کابل HDMI",
+        "جنس کانکتور": "فلزی",
+        "مقاوم در برابر سایش و فشار": "دارد"
+      }
+    },
+    "breadcrumb2": [
+      {
+        "slug": "computer-and-accessories",
+        "heading": "کامپیوتر"
+      },
+      {
+        "slug": "کابل-تبدیل",
+        "heading": "کابل و تبدیل کامپیوتری"
+      },
+      {
+        "slug": "audio-video-cable",
+        "heading": "کابل و تبدیلات صوتی و تصویری"
+      },
+      {
+        "slug": "کابل-و-تبدیل-hdmi",
+        "heading": "کابل HDMI"
+      }
+    ],
+    "highlight": {
+      "کیفیت تصویر قابل پشتیبانی": "4k",
+      "نوع رابط": "HDMI",
+      "طول کابل": "3 متر"
+    },
+    "product": {
+      "id": 1550527,
+      "heading": "کابل HDMI 4K دی نت طول 3 متر",
+      "label": "D-net HDMI 4K 3m Cable",
+      "slug": "کابل-hdmi-4k-دی-نت-طول-3-متر",
+      "in_stock": true,
+      "price": 1212000,
+      "old_price": 0,
+      "percent": 0,
+      "minimum": 1,
+      "product_image": "https://static.technosun.ir/p/2026/02/13/1770999447_wp8he6yuj.jpg",
+      "guarantee_name": "تضمین سلامت فیزیکی کالا",
+      "brand_heading": "دی نت - D-Net",
+      "price_rial": 12120000
+    },
+    "varieties": [
+      {
+        "id": 1672835,
+        "color": null,
+        "price": 1212000,
+        "old_price": 0,
+        "max_quantity": 36,
+        "seller_company_name": "تکنوسان",
+        "guarantee_name": "تضمین سلامت فیزیکی کالا"
+      }
+    ],
+    "related": [
+      {
+        "id": 1577020,
+        "heading": "اسپلیتر 4 پورت HDMI دی نت",
+        "slug": "اسپلیتر-4-پورت-hdmi-دی-نت",
+        "in_stock": true,
+        "price": 1983600,
+        "old_price": 0,
+        "percent": 0,
+        "minimum": 1,
+        "image_path": "https://static.technosun.ir/p/2026/12/12/1797097411_zr0kl4utj.jpg"
+      },
+      {
+        "id": 1576988,
+        "heading": "تبدیل HDMI به VGA دی نت + کابل Micro USB",
+        "slug": "تبدیل-hdmi-به-vga-دی-نت-کابل-micro-usb",
+        "in_stock": true,
+        "price": 838400,
+        "old_price": 0,
+        "percent": 0,
+        "minimum": 1,
+        "image_path": "https://static.technosun.ir/p/2026/12/13/1797176629_r3c5n2hs0.jpg"
+      }
+    ]
+  }
+}

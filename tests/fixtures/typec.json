@@ -1,0 +1,21 @@
+{
+  "status": true,
+  "data": {
+    "per_page": 5,
+    "current_page": 1,
+    "total": 1,
+    "last_page": 1,
+    "product": [
+      {
+        "id": 1504580,
+        "heading": "کابل تایپ سی فست شارژ 100 وات باسئوس Pudding P10355703 طول 1.2 متر کد 2",
+        "slug": "کابل-تایپ-سی-فست-شارژ-baseus-pudding-series-p10355703-6a-100w-1-2m-کد-2",
+        "in_stock": true,
+        "minimum": 1,
+        "image_path": "https://static.technosun.ir/p/2024/10/26/1729930128_fep9setn1.jpg",
+        "price": 813800,
+        "old_price": 0
+      }
+    ]
+  }
+}

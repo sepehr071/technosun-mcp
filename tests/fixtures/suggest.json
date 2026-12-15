@@ -1,0 +1,39 @@
+{
+  "products": [
+    {
+      "id": 1550527,
+      "heading": "کابل HDMI 4K دی نت طول 3 متر",
+      "slug": "کابل-hdmi-4k-دی-نت-طول-3-متر",
+      "user_in_stock": "1",
+      "variety": "1672835",
+      "category_id": "6931",
+      "image_path": "https://static.technosun.ir/p/2026/02/13/1770999447_wp8he6yuj.jpg"
+    }
+  ],
+  "brands": [
+    {
+      "rn": "1",
+      "id": "8188",
+      "heading": "زر کابل - Zar cable",
+      "slug": "zar-cable",
+      "image_path": "https://static.technosun.ir//o/2025/08/28/1756369635_0l9li9fs4.jpg"
+    }
+  ],
+  "categories": [
+    {
+      "id": "6931",
+      "heading": "کابل HDMI",
+      "slug": "کابل-و-تبدیل-hdmi",
+      "image_path": null,
+      "type": "category",
+      "brand_slug": null
+    }
+  ],
+  "tags": [
+    {
+      "slug": "cat6-lan-cable",
+      "name": "کابل شبکه Cat6",
+      "type": "tag"
+    }
+  ]
+}
