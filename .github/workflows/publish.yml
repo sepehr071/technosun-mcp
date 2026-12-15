@@ -3,11 +3,13 @@ name: Publish
 on:
   push:
     tags: ["v*"]
+  workflow_dispatch: # Register an existing PyPI release without rebuilding it
 
 permissions: {}
 
 jobs:
   build:
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -66,3 +68,39 @@ jobs:
         run: gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes --title "$GITHUB_REF_NAME"
         env:
           GH_TOKEN: ${{ github.token }}
+
+  mcp-registry:
+    needs: pypi
+    if: >-
+      !cancelled() && (needs.pypi.result == 'success' ||
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check the tagged manifest and published package
+        run: |
+          version=$(jq -er .version server.json)
+          package=${GITHUB_REPOSITORY#*/}
+          test "$(jq -r '.packages[0].identifier' server.json)" = "$package"
+          test "$(jq -r '.packages[0].version' server.json)" = "$version"
+          git diff --exit-code "refs/tags/v$version" -- server.json
+          for i in {1..18}; do
+            if curl -fsS "https://pypi.org/pypi/$package/$version/json" | jq -e --arg v "$version" '.info.version == $v' >/dev/null; then
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1
+      - name: Verify the official MCP publisher
+        run: |
+          curl -fsSL --retry 3 https://github.com/modelcontextprotocol/registry/releases/download/v1.8.31/mcp-publisher_linux_amd64.tar.gz -o publisher.tar.gz
+          echo "ad97f2a32da996c6844e8c3d2b93973a6b1970cb5353cf902c94f7283877c88f  publisher.tar.gz" | sha256sum --check
+          tar -xzf publisher.tar.gz mcp-publisher
+      - run: ./mcp-publisher login github-oidc
+      - run: ./mcp-publisher publish
